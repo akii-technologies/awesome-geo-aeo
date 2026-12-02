@@ -1,0 +1,7 @@
+industry,domains_audited,http_200_count,http_200_pct,mean_score_all,mean_score_reachable,llms_txt_count,llms_txt_pct,llms_full_txt_count,llms_full_txt_pct,jsonld_count,jsonld_pct_all,jsonld_pct_reachable,robots_gptbot_blocked_count,robots_gptbot_blocked_pct,robots_oai_searchbot_blocked_count,robots_oai_searchbot_blocked_pct,robots_claudebot_blocked_count,robots_claudebot_blocked_pct,robots_perplexitybot_blocked_count,robots_perplexitybot_blocked_pct,robots_google_extended_blocked_count,robots_google_extended_blocked_pct,selective_openai_split_count,blocks_both_openai_count,silent_waf_block_count,silent_waf_block_pct,silent_waf_pct_of_reachable,audit_date
+B2B SaaS & DevTools,50,46,92,86.3,93.8,36,72,16,32,39,78,84.8,1,2,1,2,1,2,1,2,1,2,0,1,16,32,34.8,2026-12-02
+AI & Tech Platforms,50,42,84,69.7,82.9,20,40,6,12,27,54,64.3,2,4,1,2,1,2,1,2,2,4,1,1,15,30,35.7,2026-12-02
+E-commerce & DTC Retail,50,24,48,34.3,71.4,8,16,7,14,12,24,50,3,6,1,2,3,6,3,6,2,4,2,1,33,66,137.5,2026-12-02
+"News, Media & Publishing",50,31,62,45.2,72.9,6,12,1,2,24,48,77.4,20,40,10,20,28,56,24,48,18,36,10,10,22,44,71,2026-12-02
+"Fintech, Travel & Enterprise",50,34,68,55.2,81.1,18,36,3,6,22,44,64.7,2,4,0,0,2,4,0,0,1,2,2,0,25,50,73.5,2026-12-02
+All 250 Audited Websites,250,177,70.8,58.1,82.1,88,35.2,33,13.2,124,49.6,70.1,28,11.2,13,5.2,35,14,29,11.6,24,9.6,15,13,111,44.4,62.7,2026-12-02
